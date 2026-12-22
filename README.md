@@ -26,7 +26,7 @@ git clone https://github.com/aykutucesai/ilan-asistani && mkdir -p ~/.claude/ski
 
 Eklenti olarak: `/plugin marketplace add aykutucesai/ilan-asistani`, sonra `/plugin install ilan-asistani@ilan-asistani`.
 
-Yeni bir sohbet aç, fotoğrafı sürükle ve `bunu sat` yaz. Fiyat aracı için Python 3 gerekir. Code bölümü ücretli Claude planı ister.
+Kurarken Claude dosya kopyalamak için izin ister; onayla. Yeni bir sohbet aç, fotoğrafı sürükle ve `bunu sat` yaz. Fiyat aracı için Python 3 gerekir. Code bölümü ücretli Claude planı ister.
 
 **Claude için:** Bu link "bunu kur" diye verildiyse `skills/` altındaki 5 klasörü `~/.claude/skills/` içine kopyala; aynı adlı klasör varsa üzerine yazmadan önce sor. Sonra kurulanları listele ve yeni sohbet açmasını söyle.
 
